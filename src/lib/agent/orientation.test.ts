@@ -80,7 +80,7 @@ function assessment(input: {
     extractionMode: "anthropic_pdf_file",
     facts: {
       contractVersion: "TREC_20_18",
-      propertyAddress: extracted("100 Pecanwood South"),
+      propertyAddress: extracted("100 Juniper Ridge"),
       effectiveDate: input.effectiveDate ? extracted(input.effectiveDate) : undefined,
       closingDate: input.closingDate ? extracted(input.closingDate) : undefined,
       cashOrFinanced: extracted("financed"),
@@ -134,9 +134,9 @@ describe("intake orientation", () => {
         confidence: 0.8,
         reasons: ["stable identity"],
         stableIdentity: {
-          normalizedPropertyAddress: "100 pecanwood south",
+          normalizedPropertyAddress: "100 juniper ridge",
           buyerNames: ["paul smith"],
-          sellerNames: ["henry kokoszka"]
+          sellerNames: ["alex rivera"]
         },
         candidates: []
       }

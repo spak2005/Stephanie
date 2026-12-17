@@ -582,7 +582,7 @@ describe("processAgentMailInbound reliability guards", () => {
       extractionMode: "anthropic_pdf",
       facts: {
         ...baseFacts,
-        propertyAddress: { value: "100 Pecanwood South", confidence: 0.99 },
+        propertyAddress: { value: "100 Juniper Ridge", confidence: 0.99 },
         effectiveDate: { value: "2026-03-11", confidence: 0.99 },
         closingDate: { value: "2026-04-01", confidence: 0.99 }
       }
@@ -653,7 +653,7 @@ describe("processAgentMailInbound reliability guards", () => {
       })
     );
     expect(mocks.replyTcEmailOnce.mock.calls[0][0].text).toContain(
-      "For 100 Pecanwood South, I noticed the contract dates appear to be effective 2026-03-11 and closing 2026-04-01."
+      "For 100 Juniper Ridge, I noticed the contract dates appear to be effective 2026-03-11 and closing 2026-04-01."
     );
     expect(mocks.replyTcEmailOnce.mock.calls[0][0]).not.toHaveProperty("cc");
     expect(mocks.sendTcEmailOnce).not.toHaveBeenCalled();
@@ -685,7 +685,7 @@ describe("processAgentMailInbound reliability guards", () => {
       extractionMode: "anthropic_pdf",
       facts: {
         ...baseFacts,
-        propertyAddress: { value: "100 Pecanwood South", confidence: 0.99 },
+        propertyAddress: { value: "100 Juniper Ridge", confidence: 0.99 },
         effectiveDate: { value: "2026-03-11", confidence: 0.99 },
         closingDate: { value: "2026-04-01", confidence: 0.99 }
       }
@@ -734,7 +734,7 @@ describe("processAgentMailInbound reliability guards", () => {
 
     const replyText = mocks.replyTcEmailOnce.mock.calls[0][0].text;
     expect(replyText).toContain(
-      "I saved the package for 100 Pecanwood South, but I need one clarification"
+      "I saved the package for 100 Juniper Ridge, but I need one clarification"
     );
     expect(replyText).toContain(
       "Can you confirm the status of this transaction before opening any active file."

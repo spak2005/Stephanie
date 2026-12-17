@@ -47,7 +47,7 @@ const source: DiagnosticsSourceRecords = {
     transactions: [
       {
         id: "tx-1",
-        property_address: "100 Pecanwood South",
+        property_address: "100 Juniper Ridge",
         status: "active",
         phase: "opening_file",
         current_risk: "normal"

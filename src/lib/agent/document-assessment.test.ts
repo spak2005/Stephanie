@@ -15,7 +15,7 @@ vi.mock("@/lib/contracts/anthropic-extract", () => ({
 const usableFacts = {
   contractVersion: "TREC_20_18",
   propertyAddress: {
-    value: "100 Pecanwood South, Kyle, TX 78640",
+    value: "100 Juniper Ridge, Kyle, TX 78640",
     confidence: 0.9,
     needsConfirmation: false
   },
