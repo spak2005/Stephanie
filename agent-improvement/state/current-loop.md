@@ -6,9 +6,9 @@ fixed
 
 ## Current Case
 
-Case: CASE-20260609T070431Z-kokoszka-receipted-contract-intake
+Case: CASE-20260609T070431Z-receipted-contract-intake
 
-Title: Kokoszka receipted contract intake
+Title: Receipted contract intake
 
 Failure type: product_behavior
 
@@ -31,4 +31,4 @@ Because the staged intake arrived on 2026-06-09 with contract dates that appear 
 
 ## Next Step
 
-Deploy this branch before rerunning the staged Kokoszka case against the live worker.
+Deploy this branch before rerunning the staged receipted-contract case against the live worker.
