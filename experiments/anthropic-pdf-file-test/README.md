@@ -9,7 +9,7 @@ From the repo root:
 
 ```bash
 node experiments/anthropic-pdf-file-test/run.mjs \
-  --pdf "/Users/israelogbonna/Downloads/100 Pecanwood S Receipted Contract Package - Henry & Mary Kokoszka - 3.11.26.pdf"
+  --pdf "/path/to/receipted-contract-package.pdf"
 ```
 
 The script loads `.env.local` and `.env` if present. It uses `LLM_API_KEY`
