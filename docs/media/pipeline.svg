@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+<title>How Stephanie works a forwarded contract: code gathers signals, Stephanie decides whether it is live work, then code-enforced policy gates every action</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9a958c"/></marker>
+<marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f5d4a"/></marker>
+<style>.k{font:600 10.5px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em} .t{font:400 19px 'Iowan Old Style','Charter',Georgia,serif;fill:#141414} .m{font:400 11px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#5f5a52} .lg{font:400 12px -apple-system,'Segoe UI',Inter,sans-serif;fill:#5f5a52}</style></defs>
+<rect width="1200" height="560" rx="16" fill="#faf8f3"/><rect x=".5" y=".5" width="1199" height="559" rx="16" fill="none" stroke="#e5e0d6"/>
+<text x="30" y="40" class="k" fill="#2f5d4a">HOW A FORWARDED CONTRACT BECOMES A WORKED FILE</text>
+<rect x="760" y="28" width="14" height="14" rx="3" fill="#e6efe8" stroke="#2f5d4a"/><text x="782" y="40" class="lg">Stephanie's judgment (Claude)</text>
+<rect x="980" y="28" width="14" height="14" rx="3" fill="#fff" stroke="#cfc9bd"/><text x="1002" y="40" class="lg">Code: tools and guardrails</text>
+<g transform="translate(30 70)"><rect width="215" height="132" rx="10" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#9a958c">01</text><text x="14" y="46" class="t">Email arrives</text><text x="14" y="68" class="m">AgentMail webhook,</text><text x="14" y="84" class="m">Svix-verified, queued</text><text x="14" y="100" class="m">as an Inngest event</text></g>
+<g transform="translate(273 70)"><rect width="215" height="132" rx="10" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#9a958c">02</text><text x="14" y="46" class="t">Match &amp; read</text><text x="14" y="68" class="m">thread / party / property</text><text x="14" y="84" class="m">match, ambiguous if close</text><text x="14" y="100" class="m">contract PDF → facts</text></g>
+<g transform="translate(516 70)"><rect width="215" height="132" rx="10" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#9a958c">03</text><text x="14" y="46" class="t">Orientation signals</text><text x="14" y="68" class="m">dates as day offsets</text><text x="14" y="84" class="m">all past? FYI hints?</text><text x="14" y="100" class="m">routing confidence</text></g>
+<g transform="translate(759 70)"><rect width="215" height="132" rx="10" fill="#e6efe8" stroke="#2f5d4a" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#2f5d4a">04</text><text x="14" y="46" class="t">Is this live work?</text><text x="14" y="68" class="m">active · historical</text><text x="14" y="84" class="m">informational · ambiguous</text><text x="14" y="100" class="m">blocked · noise</text></g>
+<g transform="translate(1002 70)"><rect width="168" height="132" rx="10" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.2"/><text x="14" y="30" class="t">Not live</text><text x="14" y="52" class="m">realtor-only</text><text x="14" y="68" class="m">clarification;</text><text x="14" y="84" class="m">no file, no alarms</text></g>
+<line x1="247" y1="136" x2="270" y2="136" stroke="#9a958c" stroke-width="1.5"  marker-end="url(#ar)"/>
+<line x1="490" y1="136" x2="513" y2="136" stroke="#9a958c" stroke-width="1.5"  marker-end="url(#ar)"/>
+<line x1="733" y1="136" x2="756" y2="136" stroke="#9a958c" stroke-width="1.5"  marker-end="url(#ar)"/>
+<line x1="976" y1="136" x2="999" y2="136" stroke="#2f5d4a" stroke-width="1.5"  marker-end="url(#arg)"/>
+<text x="988" y="128" class="m" text-anchor="middle" style="font-size:9.5px">else</text>
+<g transform="translate(759 250)"><rect width="215" height="132" rx="10" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#9a958c">05</text><text x="14" y="46" class="t">Open the deal file</text><text x="14" y="68" class="m">facts, parties, checklist</text><text x="14" y="84" class="m">Texas milestones on</text><text x="14" y="100" class="m">business days, tasks</text></g>
+<g transform="translate(1002 250)"><rect width="168" height="132" rx="10" fill="#e6efe8" stroke="#2f5d4a" stroke-width="1.2"/><text x="14" y="30" class="t">Memory</text><text x="14" y="52" class="m">brief rewritten,</text><text x="14" y="68" class="m">open questions,</text><text x="14" y="84" class="m">evidence → tasks</text></g>
+<g transform="translate(516 250)"><rect width="215" height="132" rx="10" fill="#e6efe8" stroke="#2f5d4a" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#2f5d4a">06</text><text x="14" y="46" class="t">Decide</text><text x="14" y="68" class="m">intent, action, reply,</text><text x="14" y="84" class="m">proposed writes with</text><text x="14" y="100" class="m">source + confidence</text></g>
+<g transform="translate(273 250)"><rect width="215" height="132" rx="10" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#9a958c">07</text><text x="14" y="46" class="t">Policy gate</text><text x="14" y="68" class="m">allowed · needs approval</text><text x="14" y="84" class="m">· blocked; outside</text><text x="14" y="100" class="m">recipients need a yes</text></g>
+<g transform="translate(30 250)"><rect width="215" height="132" rx="10" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.2"/><text x="14" y="22" class="k" fill="#9a958c">08</text><text x="14" y="46" class="t">Act once</text><text x="14" y="68" class="m">idempotent send ledger,</text><text x="14" y="84" class="m">Zod-checked writes,</text><text x="14" y="100" class="m">every step logged</text></g>
+<line x1="866.5" y1="204" x2="866.5" y2="247" stroke="#2f5d4a" stroke-width="1.5"  marker-end="url(#arg)"/>
+<text x="874.5" y="232" class="m" style="fill:#2f5d4a">active_coordination</text>
+<line x1="1000" y1="316" x2="977" y2="316" stroke="#9a958c" stroke-width="1.5"  marker-end="url(#ar)"/>
+<line x1="757" y1="316" x2="734" y2="316" stroke="#9a958c" stroke-width="1.5"  marker-end="url(#ar)"/>
+<line x1="514" y1="316" x2="491" y2="316" stroke="#9a958c" stroke-width="1.5"  marker-end="url(#ar)"/>
+<line x1="271" y1="316" x2="248" y2="316" stroke="#9a958c" stroke-width="1.5"  marker-end="url(#ar)"/>
+<g transform="translate(30 430)"><rect width="550" height="96" rx="10" fill="#ffffff" stroke="#d6d0c4"/>
+<text x="14" y="22" class="k" fill="#9a958c">WAKEUPS · EVERY 10 MIN</text><text x="14" y="48" class="t">She checks in on her own</text>
+<text x="14" y="72" class="m">plans one next action; heartbeat 24 h → 12 h → 4 h → 1 h</text></g>
+<g transform="translate(620 430)"><rect width="550" height="96" rx="10" fill="#ffffff" stroke="#d6d0c4"/>
+<text x="14" y="22" class="k" fill="#9a958c">DEADLINE MONITOR · EVERY 30 MIN</text><text x="14" y="48" class="t">Nothing slips quietly</text>
+<text x="14" y="72" class="m">at-risk milestones and stale replies → escalate to the realtor</text></g>
+<path d="M305 428 V404 H623.5 V385" fill="none" stroke="#9a958c" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#ar)"/>
+</svg>
